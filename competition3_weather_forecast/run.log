@@ -1,0 +1,352 @@
+nohup: ignoring input
+train.csv: 40000 rows, columns ['sequence_index', 'image', 'rain', 'rainfall_rate_mm_h', 'rain_coverage_pct', 'rain_amount']
+test.csv:  10993 rows
+
+png files found: 50993
+   40000  images/training
+   10000  images/validation
+     993  testset/test
+
+train: 40000 of 40000 images present
+
+test: 10993 of 10993 images present
+
+sample of 300 images: sizes {(256, 256): 300}, modes {'L': 300}
+
+rain_amount: 49.3% zeros, mean 0.1324, max 48.08
+
+data verified - safe to train
+images: loaded cache cache/images_all.npy (50993, 256, 256, 1) uint8
+  features 2048/50993
+  features 4096/50993
+  features 6144/50993
+  features 8192/50993
+  features 10240/50993
+  features 12288/50993
+  features 14336/50993
+  features 16384/50993
+  features 18432/50993
+  features 20480/50993
+  features 22528/50993
+  features 24576/50993
+  features 26624/50993
+  features 28672/50993
+  features 30720/50993
+  features 32768/50993
+  features 34816/50993
+  features 36864/50993
+  features 38912/50993
+  features 40960/50993
+  features 43008/50993
+  features 45056/50993
+  features 47104/50993
+  features 49152/50993
+  features 50993/50993
+114 features, 40000 train rows, 10993 test rows
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  regression fold 0: rmse 0.7273  iters 31
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  regression fold 1: rmse 0.3216  iters 39
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  regression fold 2: rmse 0.6618  iters 118
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  regression fold 3: rmse 1.1016  iters 376
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  regression fold 4: rmse 0.7855  iters 95
+gbm_l2: OOF RMSE 0.7435  (11s)
+saved preds/gbm_l2.npz  oof (40000, 1) test (10993, 1)
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tweedie fold 0: rmse 0.6828  iters 78
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tweedie fold 1: rmse 0.3084  iters 84
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tweedie fold 2: rmse 0.7142  iters 138
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tweedie fold 3: rmse 1.1956  iters 142
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tweedie fold 4: rmse 0.7749  iters 134
+gbm_tweedie: OOF RMSE 0.7649  (13s)
+saved preds/gbm_tweedie.npz  oof (40000, 1) test (10993, 1)
+images: loaded cache cache/images_all.npy (50993, 256, 256, 1) uint8
+/workspace/comp3/code/train_cnn.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  img_t = torch.from_numpy(imgs.astype(np.int32) if imgs.dtype == np.uint16 else imgs)
+[cnx_t3] images (50993, 256, 256, 1) uint8 on GPU; frames=3 -> 3 input channels; size 256
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[cnx_t3] fold 0 ep 1/12 loss 1.8599 val rmse raw 0.8174 p*amt 0.7718 (50s)
+[cnx_t3] fold 0 ep 2/12 loss 0.7544 val rmse raw 0.6729 p*amt 0.6846 (73s)
+[cnx_t3] fold 0 ep 3/12 loss 0.6599 val rmse raw 0.5955 p*amt 0.6183 (97s)
+[cnx_t3] fold 0 ep 4/12 loss 0.5468 val rmse raw 0.5438 p*amt 0.5676 (121s)
+[cnx_t3] fold 0 ep 5/12 loss 0.4620 val rmse raw 0.4993 p*amt 0.5157 (145s)
+[cnx_t3] fold 0 ep 6/12 loss 0.4064 val rmse raw 0.4851 p*amt 0.4980 (169s)
+[cnx_t3] fold 0 ep 7/12 loss 0.3607 val rmse raw 0.4640 p*amt 0.4742 (193s)
+[cnx_t3] fold 0 ep 8/12 loss 0.2889 val rmse raw 0.4445 p*amt 0.4410 (216s)
+[cnx_t3] fold 0 ep 9/12 loss 0.2527 val rmse raw 0.4291 p*amt 0.4222 (240s)
+[cnx_t3] fold 0 ep 10/12 loss 0.2033 val rmse raw 0.4333 p*amt 0.4286 (264s)
+[cnx_t3] fold 0 ep 11/12 loss 0.1744 val rmse raw 0.4332 p*amt 0.4301 (288s)
+[cnx_t3] fold 0 ep 12/12 loss 0.1703 val rmse raw 0.4318 p*amt 0.4308 (313s)
+[cnx_t3] fold 0 FINAL (tta 8) rmse raw 0.4274 p*amt 0.4199
+[cnx_t3] fold 1 ep 1/12 loss 2.3292 val rmse raw 0.5415 p*amt 0.4354 (26s)
+[cnx_t3] fold 1 ep 2/12 loss 0.9207 val rmse raw 0.3071 p*amt 0.3281 (49s)
+[cnx_t3] fold 1 ep 3/12 loss 0.7517 val rmse raw 0.2459 p*amt 0.2707 (73s)
+[cnx_t3] fold 1 ep 4/12 loss 0.5693 val rmse raw 0.2403 p*amt 0.2460 (96s)
+[cnx_t3] fold 1 ep 5/12 loss 0.5537 val rmse raw 0.2337 p*amt 0.2449 (120s)
+[cnx_t3] fold 1 ep 6/12 loss 0.4317 val rmse raw 0.2388 p*amt 0.2455 (143s)
+[cnx_t3] fold 1 ep 7/12 loss 0.3765 val rmse raw 0.2421 p*amt 0.2525 (167s)
+[cnx_t3] fold 1 ep 8/12 loss 0.2919 val rmse raw 0.2384 p*amt 0.2466 (191s)
+[cnx_t3] fold 1 ep 9/12 loss 0.2546 val rmse raw 0.2324 p*amt 0.2374 (214s)
+[cnx_t3] fold 1 ep 10/12 loss 0.2096 val rmse raw 0.2292 p*amt 0.2375 (238s)
+[cnx_t3] fold 1 ep 11/12 loss 0.1895 val rmse raw 0.2390 p*amt 0.2460 (262s)
+[cnx_t3] fold 1 ep 12/12 loss 0.1764 val rmse raw 0.2444 p*amt 0.2500 (286s)
+[cnx_t3] fold 1 FINAL (tta 8) rmse raw 0.2487 p*amt 0.2468
+[cnx_t3] fold 2 ep 1/12 loss 1.7434 val rmse raw 0.9280 p*amt 0.8882 (31s)
+[cnx_t3] fold 2 ep 2/12 loss 0.7676 val rmse raw 0.6754 p*amt 0.6887 (56s)
+[cnx_t3] fold 2 ep 3/12 loss 0.6310 val rmse raw 0.6101 p*amt 0.6635 (81s)
+[cnx_t3] fold 2 ep 4/12 loss 0.5458 val rmse raw 0.5933 p*amt 0.6492 (107s)
+[cnx_t3] fold 2 ep 5/12 loss 0.4578 val rmse raw 0.5697 p*amt 0.6170 (132s)
+[cnx_t3] fold 2 ep 6/12 loss 0.4140 val rmse raw 0.5496 p*amt 0.6019 (157s)
+[cnx_t3] fold 2 ep 7/12 loss 0.3213 val rmse raw 0.5403 p*amt 0.5878 (182s)
+[cnx_t3] fold 2 ep 8/12 loss 0.2709 val rmse raw 0.5347 p*amt 0.5754 (207s)
+[cnx_t3] fold 2 ep 9/12 loss 0.2193 val rmse raw 0.5198 p*amt 0.5597 (233s)
+[cnx_t3] fold 2 ep 10/12 loss 0.1940 val rmse raw 0.5202 p*amt 0.5568 (258s)
+[cnx_t3] fold 2 ep 11/12 loss 0.1662 val rmse raw 0.5238 p*amt 0.5585 (283s)
+[cnx_t3] fold 2 ep 12/12 loss 0.1564 val rmse raw 0.5289 p*amt 0.5635 (308s)
+[cnx_t3] fold 2 FINAL (tta 8) rmse raw 0.5290 p*amt 0.5699
+[cnx_t3] fold 3 ep 1/12 loss 1.6967 val rmse raw 1.4317 p*amt 1.4331 (30s)
+[cnx_t3] fold 3 ep 2/12 loss 0.6726 val rmse raw 1.2561 p*amt 1.3051 (55s)
+[cnx_t3] fold 3 ep 3/12 loss 0.5476 val rmse raw 1.1665 p*amt 1.2240 (79s)
+[cnx_t3] fold 3 ep 4/12 loss 0.4584 val rmse raw 1.0568 p*amt 1.1068 (104s)
+[cnx_t3] fold 3 ep 5/12 loss 0.4356 val rmse raw 0.9614 p*amt 0.9955 (129s)
+[cnx_t3] fold 3 ep 6/12 loss 0.3671 val rmse raw 0.8716 p*amt 0.8957 (154s)
+[cnx_t3] fold 3 ep 7/12 loss 0.2963 val rmse raw 0.8088 p*amt 0.8311 (178s)
+[cnx_t3] fold 3 ep 8/12 loss 0.2485 val rmse raw 0.8001 p*amt 0.8108 (203s)
+[cnx_t3] fold 3 ep 9/12 loss 0.2125 val rmse raw 0.7598 p*amt 0.7726 (228s)
+[cnx_t3] fold 3 ep 10/12 loss 0.1840 val rmse raw 0.7482 p*amt 0.7643 (252s)
+[cnx_t3] fold 3 ep 11/12 loss 0.1601 val rmse raw 0.7414 p*amt 0.7564 (277s)
+[cnx_t3] fold 3 ep 12/12 loss 0.1536 val rmse raw 0.7342 p*amt 0.7522 (302s)
+[cnx_t3] fold 3 FINAL (tta 8) rmse raw 0.7275 p*amt 0.7412
+[cnx_t3] fold 4 ep 1/12 loss 1.7197 val rmse raw 1.0054 p*amt 0.9989 (30s)
+[cnx_t3] fold 4 ep 2/12 loss 0.7686 val rmse raw 0.7918 p*amt 0.8316 (54s)
+[cnx_t3] fold 4 ep 3/12 loss 0.6160 val rmse raw 0.6481 p*amt 0.6792 (78s)
+[cnx_t3] fold 4 ep 4/12 loss 0.5184 val rmse raw 0.6020 p*amt 0.6242 (102s)
+[cnx_t3] fold 4 ep 5/12 loss 0.4529 val rmse raw 0.5917 p*amt 0.6192 (127s)
+[cnx_t3] fold 4 ep 6/12 loss 0.4175 val rmse raw 0.5820 p*amt 0.6111 (151s)
+[cnx_t3] fold 4 ep 7/12 loss 0.3375 val rmse raw 0.5843 p*amt 0.5955 (176s)
+[cnx_t3] fold 4 ep 8/12 loss 0.2889 val rmse raw 0.5933 p*amt 0.5989 (200s)
+[cnx_t3] fold 4 ep 9/12 loss 0.2282 val rmse raw 0.6000 p*amt 0.6077 (225s)
+[cnx_t3] fold 4 ep 10/12 loss 0.1938 val rmse raw 0.6064 p*amt 0.6124 (249s)
+[cnx_t3] fold 4 ep 11/12 loss 0.1719 val rmse raw 0.6083 p*amt 0.6145 (274s)
+[cnx_t3] fold 4 ep 12/12 loss 0.1601 val rmse raw 0.6087 p*amt 0.6157 (298s)
+[cnx_t3] fold 4 FINAL (tta 8) rmse raw 0.5801 p*amt 0.5835
+[cnx_t3] OOF: model=convnext_tiny.fb_in22k frames=3 size=256 epochs=12 oof_rmse_raw=0.5130 oof_rmse_p*amt=0.5229
+saved preds/cnx_t3.npz  oof (40000, 5) test (10993, 5)
+images: loaded cache cache/images_all.npy (50993, 256, 256, 1) uint8
+/workspace/comp3/code/train_cnn.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  img_t = torch.from_numpy(imgs.astype(np.int32) if imgs.dtype == np.uint16 else imgs)
+[cnx_t1] images (50993, 256, 256, 1) uint8 on GPU; frames=1 -> 1 input channels; size 256
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[cnx_t1] fold 0 ep 1/12 loss 1.6034 val rmse raw 0.7899 p*amt 0.7347 (51s)
+[cnx_t1] fold 0 ep 2/12 loss 0.6259 val rmse raw 0.7073 p*amt 0.6929 (75s)
+[cnx_t1] fold 0 ep 3/12 loss 0.6029 val rmse raw 0.6375 p*amt 0.7069 (99s)
+[cnx_t1] fold 0 ep 4/12 loss 0.4809 val rmse raw 0.5740 p*amt 0.6988 (123s)
+[cnx_t1] fold 0 ep 5/12 loss 0.3902 val rmse raw 0.4801 p*amt 0.5073 (147s)
+[cnx_t1] fold 0 ep 6/12 loss 0.3414 val rmse raw 0.4652 p*amt 0.4588 (171s)
+[cnx_t1] fold 0 ep 7/12 loss 0.3135 val rmse raw 0.4227 p*amt 0.4085 (195s)
+[cnx_t1] fold 0 ep 8/12 loss 0.2506 val rmse raw 0.4024 p*amt 0.3965 (219s)
+[cnx_t1] fold 0 ep 9/12 loss 0.2067 val rmse raw 0.3848 p*amt 0.3856 (244s)
+[cnx_t1] fold 0 ep 10/12 loss 0.1720 val rmse raw 0.3832 p*amt 0.3876 (268s)
+[cnx_t1] fold 0 ep 11/12 loss 0.1470 val rmse raw 0.3774 p*amt 0.3880 (292s)
+[cnx_t1] fold 0 ep 12/12 loss 0.1348 val rmse raw 0.3710 p*amt 0.3851 (317s)
+[cnx_t1] fold 0 FINAL (tta 8) rmse raw 0.3746 p*amt 0.3856
+[cnx_t1] fold 1 ep 1/12 loss 2.0780 val rmse raw 0.4136 p*amt 0.4116 (26s)
+[cnx_t1] fold 1 ep 2/12 loss 0.7485 val rmse raw 0.2843 p*amt 0.2995 (49s)
+[cnx_t1] fold 1 ep 3/12 loss 0.5762 val rmse raw 0.2334 p*amt 0.2738 (73s)
+[cnx_t1] fold 1 ep 4/12 loss 0.5252 val rmse raw 0.2233 p*amt 0.2406 (97s)
+[cnx_t1] fold 1 ep 5/12 loss 0.5000 val rmse raw 0.2281 p*amt 0.2370 (120s)
+[cnx_t1] fold 1 ep 6/12 loss 0.3709 val rmse raw 0.2310 p*amt 0.2416 (144s)
+[cnx_t1] fold 1 ep 7/12 loss 0.3263 val rmse raw 0.2286 p*amt 0.2485 (168s)
+[cnx_t1] fold 1 ep 8/12 loss 0.2386 val rmse raw 0.2349 p*amt 0.2446 (192s)
+[cnx_t1] fold 1 ep 9/12 loss 0.2005 val rmse raw 0.2299 p*amt 0.2277 (216s)
+[cnx_t1] fold 1 ep 10/12 loss 0.1716 val rmse raw 0.2270 p*amt 0.2281 (239s)
+[cnx_t1] fold 1 ep 11/12 loss 0.1441 val rmse raw 0.2394 p*amt 0.2413 (263s)
+[cnx_t1] fold 1 ep 12/12 loss 0.1353 val rmse raw 0.2401 p*amt 0.2469 (287s)
+[cnx_t1] fold 1 FINAL (tta 8) rmse raw 0.2231 p*amt 0.2202
+[cnx_t1] fold 2 ep 1/12 loss 1.6651 val rmse raw 0.8557 p*amt 0.8247 (31s)
+[cnx_t1] fold 2 ep 2/12 loss 0.6699 val rmse raw 0.6136 p*amt 0.6209 (56s)
+[cnx_t1] fold 2 ep 3/12 loss 0.5486 val rmse raw 0.5405 p*amt 0.5871 (81s)
+[cnx_t1] fold 2 ep 4/12 loss 0.4464 val rmse raw 0.5185 p*amt 0.5689 (106s)
+[cnx_t1] fold 2 ep 5/12 loss 0.3847 val rmse raw 0.5198 p*amt 0.5664 (132s)
+[cnx_t1] fold 2 ep 6/12 loss 0.3235 val rmse raw 0.5024 p*amt 0.5481 (157s)
+[cnx_t1] fold 2 ep 7/12 loss 0.2725 val rmse raw 0.4821 p*amt 0.5247 (182s)
+[cnx_t1] fold 2 ep 8/12 loss 0.2403 val rmse raw 0.4949 p*amt 0.5346 (207s)
+[cnx_t1] fold 2 ep 9/12 loss 0.1989 val rmse raw 0.4981 p*amt 0.5343 (233s)
+[cnx_t1] fold 2 ep 10/12 loss 0.1680 val rmse raw 0.5047 p*amt 0.5412 (258s)
+[cnx_t1] fold 2 ep 11/12 loss 0.1440 val rmse raw 0.5112 p*amt 0.5448 (283s)
+[cnx_t1] fold 2 ep 12/12 loss 0.1330 val rmse raw 0.5142 p*amt 0.5457 (309s)
+[cnx_t1] fold 2 FINAL (tta 8) rmse raw 0.5156 p*amt 0.5423
+[cnx_t1] fold 3 ep 1/12 loss 1.3716 val rmse raw 1.4511 p*amt 1.4972 (30s)
+[cnx_t1] fold 3 ep 2/12 loss 0.5679 val rmse raw 1.1462 p*amt 1.1763 (55s)
+[cnx_t1] fold 3 ep 3/12 loss 0.4548 val rmse raw 1.0130 p*amt 1.0484 (80s)
+[cnx_t1] fold 3 ep 4/12 loss 0.4013 val rmse raw 0.9419 p*amt 0.9519 (105s)
+[cnx_t1] fold 3 ep 5/12 loss 0.3813 val rmse raw 0.8619 p*amt 0.8876 (130s)
+[cnx_t1] fold 3 ep 6/12 loss 0.3199 val rmse raw 0.7884 p*amt 0.8376 (155s)
+[cnx_t1] fold 3 ep 7/12 loss 0.2696 val rmse raw 0.7840 p*amt 0.8171 (180s)
+[cnx_t1] fold 3 ep 8/12 loss 0.2331 val rmse raw 0.7801 p*amt 0.8009 (205s)
+[cnx_t1] fold 3 ep 9/12 loss 0.1840 val rmse raw 0.7418 p*amt 0.7534 (230s)
+[cnx_t1] fold 3 ep 10/12 loss 0.1616 val rmse raw 0.7283 p*amt 0.7322 (255s)
+[cnx_t1] fold 3 ep 11/12 loss 0.1344 val rmse raw 0.7067 p*amt 0.7107 (281s)
+[cnx_t1] fold 3 ep 12/12 loss 0.1228 val rmse raw 0.7046 p*amt 0.7029 (306s)
+[cnx_t1] fold 3 FINAL (tta 8) rmse raw 0.7097 p*amt 0.6974
+[cnx_t1] fold 4 ep 1/12 loss 2.0264 val rmse raw 0.9357 p*amt 0.9979 (30s)
+[cnx_t1] fold 4 ep 2/12 loss 0.6119 val rmse raw 0.6961 p*amt 0.7473 (54s)
+[cnx_t1] fold 4 ep 3/12 loss 0.5408 val rmse raw 0.6108 p*amt 0.6064 (79s)
+[cnx_t1] fold 4 ep 4/12 loss 0.4369 val rmse raw 0.5643 p*amt 0.5803 (104s)
+[cnx_t1] fold 4 ep 5/12 loss 0.4329 val rmse raw 0.5477 p*amt 0.5617 (129s)
+[cnx_t1] fold 4 ep 6/12 loss 0.3235 val rmse raw 0.5242 p*amt 0.5713 (153s)
+[cnx_t1] fold 4 ep 7/12 loss 0.2635 val rmse raw 0.5123 p*amt 0.5358 (178s)
+[cnx_t1] fold 4 ep 8/12 loss 0.2260 val rmse raw 0.5168 p*amt 0.5283 (203s)
+[cnx_t1] fold 4 ep 9/12 loss 0.1861 val rmse raw 0.5072 p*amt 0.5145 (228s)
+[cnx_t1] fold 4 ep 10/12 loss 0.1552 val rmse raw 0.5041 p*amt 0.5093 (253s)
+[cnx_t1] fold 4 ep 11/12 loss 0.1326 val rmse raw 0.4974 p*amt 0.4997 (277s)
+[cnx_t1] fold 4 ep 12/12 loss 0.1243 val rmse raw 0.4977 p*amt 0.5000 (302s)
+[cnx_t1] fold 4 FINAL (tta 8) rmse raw 0.4918 p*amt 0.4944
+[cnx_t1] OOF: model=convnext_tiny.fb_in22k frames=1 size=256 epochs=12 oof_rmse_raw=0.4747 oof_rmse_p*amt=0.4785
+saved preds/cnx_t1.npz  oof (40000, 5) test (10993, 5)
+images: loaded cache cache/images_all.npy (50993, 256, 256, 1) uint8
+/workspace/comp3/code/train_cnn.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  img_t = torch.from_numpy(imgs.astype(np.int32) if imgs.dtype == np.uint16 else imgs)
+[effv2_t5] images (50993, 256, 256, 1) uint8 on GPU; frames=5 -> 5 input channels; size 256
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[effv2_t5] fold 0 ep 1/12 loss 5.2771 val rmse raw 0.8835 p*amt 0.9234 (95s)
+[effv2_t5] fold 0 ep 2/12 loss 0.9192 val rmse raw 0.7597 p*amt 0.8544 (122s)
+[effv2_t5] fold 0 ep 3/12 loss 0.8113 val rmse raw 0.6733 p*amt 0.7745 (150s)
+[effv2_t5] fold 0 ep 4/12 loss 0.6922 val rmse raw 0.5888 p*amt 0.6832 (180s)
+[effv2_t5] fold 0 ep 5/12 loss 0.5848 val rmse raw 0.5465 p*amt 0.6175 (209s)
+[effv2_t5] fold 0 ep 6/12 loss 0.5277 val rmse raw 0.5334 p*amt 0.5775 (238s)
+[effv2_t5] fold 0 ep 7/12 loss 0.4483 val rmse raw 0.5209 p*amt 0.5518 (268s)
+[effv2_t5] fold 0 ep 8/12 loss 0.3698 val rmse raw 0.5018 p*amt 0.5280 (298s)
+[effv2_t5] fold 0 ep 9/12 loss 0.3111 val rmse raw 0.4888 p*amt 0.5089 (327s)
+[effv2_t5] fold 0 ep 10/12 loss 0.2658 val rmse raw 0.4750 p*amt 0.4841 (356s)
+[effv2_t5] fold 0 ep 11/12 loss 0.2516 val rmse raw 0.4836 p*amt 0.4887 (386s)
+[effv2_t5] fold 0 ep 12/12 loss 0.2261 val rmse raw 0.4887 p*amt 0.4869 (415s)
+[effv2_t5] fold 0 FINAL (tta 8) rmse raw 0.4622 p*amt 0.4627
+[effv2_t5] fold 1 ep 1/12 loss 5.4230 val rmse raw 0.5230 p*amt 0.5285 (40s)
+[effv2_t5] fold 1 ep 2/12 loss 0.9919 val rmse raw 0.4028 p*amt 0.4589 (69s)
+[effv2_t5] fold 1 ep 3/12 loss 0.7870 val rmse raw 0.3705 p*amt 0.4217 (98s)
+[effv2_t5] fold 1 ep 4/12 loss 0.7301 val rmse raw 0.3216 p*amt 0.3729 (127s)
+[effv2_t5] fold 1 ep 5/12 loss 0.6612 val rmse raw 0.2938 p*amt 0.3218 (155s)
+[effv2_t5] fold 1 ep 6/12 loss 0.5656 val rmse raw 0.3066 p*amt 0.2991 (184s)
+[effv2_t5] fold 1 ep 7/12 loss 0.4725 val rmse raw 0.3166 p*amt 0.2932 (213s)
+[effv2_t5] fold 1 ep 8/12 loss 0.4222 val rmse raw 0.3280 p*amt 0.2999 (242s)
+[effv2_t5] fold 1 ep 9/12 loss 0.3474 val rmse raw 0.3379 p*amt 0.3158 (270s)
+[effv2_t5] fold 1 ep 10/12 loss 0.2994 val rmse raw 0.3526 p*amt 0.3354 (300s)
+[effv2_t5] fold 1 ep 11/12 loss 0.2593 val rmse raw 0.3371 p*amt 0.3268 (328s)
+[effv2_t5] fold 1 ep 12/12 loss 0.2571 val rmse raw 0.3320 p*amt 0.3224 (357s)
+[effv2_t5] fold 1 FINAL (tta 8) rmse raw 0.3124 p*amt 0.3019
+[effv2_t5] fold 2 ep 1/12 loss 5.3721 val rmse raw 1.0063 p*amt 1.0588 (43s)
+[effv2_t5] fold 2 ep 2/12 loss 0.8375 val rmse raw 0.9401 p*amt 1.0003 (72s)
+[effv2_t5] fold 2 ep 3/12 loss 0.7354 val rmse raw 0.9142 p*amt 0.9601 (103s)
+[effv2_t5] fold 2 ep 4/12 loss 0.6785 val rmse raw 0.8414 p*amt 0.8978 (133s)
+[effv2_t5] fold 2 ep 5/12 loss 0.6229 val rmse raw 0.7795 p*amt 0.8396 (164s)
+[effv2_t5] fold 2 ep 6/12 loss 0.5177 val rmse raw 0.7418 p*amt 0.7899 (195s)
+[effv2_t5] fold 2 ep 7/12 loss 0.4271 val rmse raw 0.7031 p*amt 0.7430 (225s)
+[effv2_t5] fold 2 ep 8/12 loss 0.3533 val rmse raw 0.6853 p*amt 0.7157 (256s)
+[effv2_t5] fold 2 ep 9/12 loss 0.3059 val rmse raw 0.6740 p*amt 0.6969 (287s)
+[effv2_t5] fold 2 ep 10/12 loss 0.2801 val rmse raw 0.6599 p*amt 0.6810 (318s)
+[effv2_t5] fold 2 ep 11/12 loss 0.2504 val rmse raw 0.6436 p*amt 0.6614 (349s)
+[effv2_t5] fold 2 ep 12/12 loss 0.2271 val rmse raw 0.6363 p*amt 0.6501 (378s)
+[effv2_t5] fold 2 FINAL (tta 8) rmse raw 0.6290 p*amt 0.6417
+[effv2_t5] fold 3 ep 1/12 loss 5.1012 val rmse raw 1.5746 p*amt 1.6207 (44s)
+[effv2_t5] fold 3 ep 2/12 loss 0.7532 val rmse raw 1.5308 p*amt 1.5713 (74s)
+[effv2_t5] fold 3 ep 3/12 loss 0.6653 val rmse raw 1.3824 p*amt 1.4602 (105s)
+[effv2_t5] fold 3 ep 4/12 loss 0.6039 val rmse raw 1.2349 p*amt 1.3244 (134s)
+[effv2_t5] fold 3 ep 5/12 loss 0.4783 val rmse raw 1.0457 p*amt 1.1245 (164s)
+[effv2_t5] fold 3 ep 6/12 loss 0.4393 val rmse raw 0.9521 p*amt 1.0368 (194s)
+[effv2_t5] fold 3 ep 7/12 loss 0.3828 val rmse raw 0.8882 p*amt 0.9635 (223s)
+[effv2_t5] fold 3 ep 8/12 loss 0.3282 val rmse raw 0.8786 p*amt 0.9497 (252s)
+[effv2_t5] fold 3 ep 9/12 loss 0.2613 val rmse raw 0.9140 p*amt 0.9801 (283s)
+[effv2_t5] fold 3 ep 10/12 loss 0.2283 val rmse raw 0.9176 p*amt 0.9696 (314s)
+[effv2_t5] fold 3 ep 11/12 loss 0.2119 val rmse raw 0.9374 p*amt 0.9888 (344s)
+[effv2_t5] fold 3 ep 12/12 loss 0.2052 val rmse raw 0.9357 p*amt 0.9819 (373s)
+[effv2_t5] fold 3 FINAL (tta 8) rmse raw 0.9220 p*amt 0.9769
+[effv2_t5] fold 4 ep 1/12 loss 6.1018 val rmse raw 1.1293 p*amt 1.1717 (42s)
+[effv2_t5] fold 4 ep 2/12 loss 0.8498 val rmse raw 0.9873 p*amt 1.1094 (72s)
+[effv2_t5] fold 4 ep 3/12 loss 0.7139 val rmse raw 0.8383 p*amt 0.9974 (102s)
+[effv2_t5] fold 4 ep 4/12 loss 0.6190 val rmse raw 0.6915 p*amt 0.8070 (130s)
+[effv2_t5] fold 4 ep 5/12 loss 0.5341 val rmse raw 0.6456 p*amt 0.7020 (161s)
+[effv2_t5] fold 4 ep 6/12 loss 0.5086 val rmse raw 0.6391 p*amt 0.6979 (191s)
+[effv2_t5] fold 4 ep 7/12 loss 0.4320 val rmse raw 0.6372 p*amt 0.7034 (221s)
+[effv2_t5] fold 4 ep 8/12 loss 0.3562 val rmse raw 0.6428 p*amt 0.6944 (251s)
+[effv2_t5] fold 4 ep 9/12 loss 0.3279 val rmse raw 0.6434 p*amt 0.6861 (280s)
+[effv2_t5] fold 4 ep 10/12 loss 0.2781 val rmse raw 0.6517 p*amt 0.6880 (310s)
+[effv2_t5] fold 4 ep 11/12 loss 0.2497 val rmse raw 0.6543 p*amt 0.6897 (340s)
+[effv2_t5] fold 4 ep 12/12 loss 0.2219 val rmse raw 0.6570 p*amt 0.6923 (370s)
+[effv2_t5] fold 4 FINAL (tta 8) rmse raw 0.6269 p*amt 0.6507
+[effv2_t5] OOF: model=tf_efficientnetv2_s.in21k frames=5 size=256 epochs=12 oof_rmse_raw=0.6056 oof_rmse_p*amt=0.6268
+saved preds/effv2_t5.npz  oof (40000, 5) test (10993, 5)
+5 models, 17 columns
+  cnx_t1: model=convnext_tiny.fb_in22k frames=1 size=256 epochs=12 oof_rmse_raw=0.4747 oof_rmse_p*amt=0.4785
+  cnx_t3: model=convnext_tiny.fb_in22k frames=3 size=256 epochs=12 oof_rmse_raw=0.5130 oof_rmse_p*amt=0.5229
+  effv2_t5: model=tf_efficientnetv2_s.in21k frames=5 size=256 epochs=12 oof_rmse_raw=0.6056 oof_rmse_p*amt=0.6268
+  gbm_l2: oof_rmse=0.7435
+  gbm_tweedie: oof_rmse=0.7649
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.12/dist-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+# Competition 3 - final ensemble
+
+Cross-validation: 5 folds by calendar week (same folds for every model), 40000 training tiles.
+Constant-mean baseline OOF RMSE: 1.0922
+
+## Base models
+
+- cnx_t1: model=convnext_tiny.fb_in22k frames=1 size=256 epochs=12 oof_rmse_raw=0.4747 oof_rmse_p*amt=0.4785
+- cnx_t3: model=convnext_tiny.fb_in22k frames=3 size=256 epochs=12 oof_rmse_raw=0.5130 oof_rmse_p*amt=0.5229
+- effv2_t5: model=tf_efficientnetv2_s.in21k frames=5 size=256 epochs=12 oof_rmse_raw=0.6056 oof_rmse_p*amt=0.6268
+- gbm_l2: oof_rmse=0.7435
+- gbm_tweedie: oof_rmse=0.7649
+
+| column | raw OOF RMSE | calibrated OOF RMSE |
+|---|---|---|
+| cnx_t1:amount | 0.4747 | 0.4854 |
+| cnx_t1:p_x_amt | 0.4785 | 0.4892 |
+| cnx_t1:p_x_rate_cov | 0.4996 | 0.5111 |
+| cnx_t3:amount | 0.5130 | 0.5305 |
+| cnx_t3:p_x_amt | 0.5229 | 0.5407 |
+| cnx_t3:p_x_rate_cov | 0.5445 | 0.5750 |
+| effv2_t5:amount | 0.6056 | 0.5892 |
+| effv2_t5:p_x_amt | 0.6268 | 0.5957 |
+| effv2_t5:p_x_rate_cov | 0.6350 | 0.6172 |
+| gbm_l2:amount | 0.7435 | 0.7520 |
+| gbm_tweedie:amount | 0.7649 | 0.7711 |
+
+## Level-2 candidates (OOF RMSE)
+
+| candidate | OOF RMSE |
+|---|---|
+| A_best_single (picked) | 0.4854 |
+| B_nnls_blend | 0.4890 |
+| C_lgbm_stack | 0.5466 |
+| D_avg_B_C | 0.5016 |
+
+NNLS blend weights: cnx_t1:amount 0.683, cnx_t1:p_x_amt 0.256, nbr_mean:cnx_t1:p_x_amt 0.120, nbr_mean:cnx_t1:p_x_rate_cov 0.045
+
+Submission: submission/submission_final.csv, 10993 rows (993 from the scrambled-name test scenes), mean 0.2163, max 35.840, share > 0.01: 26.6%
+
+wrote submission/submission_final.csv: 10993 rows, picked A_best_single
