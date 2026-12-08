@@ -1,0 +1,281 @@
+nohup: ignoring input
+data roots: ['/workspace/data']
+424 train rows | 96 test rows | 520 image files | missing train 0 | missing test 0
+26 unique ages | range 4-103
+baseline MAE (predict median): 25.458
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/2c19f6666e0e163c7954df66cb901353fcad088e.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/2c19f6666e0e163c7954df66cb901353fcad088e.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb.incomplete'.
+Continuing without setting permissions.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/5a12a1eb250987a4eee0e3e7d7338c4b22724be1.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/5a12a1eb250987a4eee0e3e7d7338c4b22724be1.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/702bb12920b291cade3706cf215c1604d2255d93.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/702bb12920b291cade3706cf215c1604d2255d93.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/4297ea6a8d2bae1fea8f48b45e257814dcb11f69.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/4297ea6a8d2bae1fea8f48b45e257814dcb11f69.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/76e821f1b6f0a9709293c3b6b51ed90980b3166b.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/76e821f1b6f0a9709293c3b6b51ed90980b3166b.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/580c79c6862f31d1f9bd08dd1a415ba0d0502cd9.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/580c79c6862f31d1f9bd08dd1a415ba0d0502cd9.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/9bfb42aa97dcd61e89f279ccaee988bccb4fabae.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--openai--clip-vit-large-patch14/blobs/9bfb42aa97dcd61e89f279ccaee988bccb4fabae.incomplete'.
+Continuing without setting permissions.
+features ok: clip 1.0
+features ok: clip 0.7
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/a513b447f6b05f640f9980d25f4d8a5cff6cd25d.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/a513b447f6b05f640f9980d25f4d8a5cff6cd25d.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/051261b5a784a2e7e5f93de1f86d170d69a9efd9.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/051261b5a784a2e7e5f93de1f86d170d69a9efd9.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/70741c5c1f6d21423ebf51ee77ef2fce868c33f2.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/70741c5c1f6d21423ebf51ee77ef2fce868c33f2.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/6555f2261d409dea394d6b6973129a53b8725803.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/6555f2261d409dea394d6b6973129a53b8725803.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/6d6fd0bd6cc263099dc98e4fa383f90c9baa3521.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip-so400m-patch14-384/blobs/6d6fd0bd6cc263099dc98e4fa383f90c9baa3521.incomplete'.
+Continuing without setting permissions.
+features ok: siglip 1.0
+features ok: siglip 0.7
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/7c1e0ed1759922fc4eb362d3b405958e829f364d.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/7c1e0ed1759922fc4eb362d3b405958e829f364d.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/9f4f4a49f908ef0c979bce8ff5a5c0e88882dc6c5dc4304387cbbd152558e2c2.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/9f4f4a49f908ef0c979bce8ff5a5c0e88882dc6c5dc4304387cbbd152558e2c2.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/e9e084ab5a0d74573432f1dcf11c1bdd8d9b3655.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/e9e084ab5a0d74573432f1dcf11c1bdd8d9b3655.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/d97c5412159422c3b56fbc99076b1dcc25dd7856.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/d97c5412159422c3b56fbc99076b1dcc25dd7856.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/8d6368f7e735fbe4781bf6e956b7c6ad0586df80.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--google--siglip2-so400m-patch14-384/blobs/8d6368f7e735fbe4781bf6e956b7c6ad0586df80.incomplete'.
+Continuing without setting permissions.
+features ok: siglip2 0.7
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/38a5d523326dafc4a3409504bc8f9aa73b5bc555.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/38a5d523326dafc4a3409504bc8f9aa73b5bc555.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/036e6e2bd49697511f4f8b8cb5ee465f93025f7a69a145eadeb9a881ace9b18d.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/036e6e2bd49697511f4f8b8cb5ee465f93025f7a69a145eadeb9a881ace9b18d.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/5a12a1eb250987a4eee0e3e7d7338c4b22724be1.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/5a12a1eb250987a4eee0e3e7d7338c4b22724be1.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/e3e138b103e00cb9cfb2ab6ef11d96b47ddd9e04.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/e3e138b103e00cb9cfb2ab6ef11d96b47ddd9e04.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/182766ce89b439768edadda342519f33802f5364.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/182766ce89b439768edadda342519f33802f5364.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/80954e3a66452c700b68842dcebc85e08dd3306a.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/80954e3a66452c700b68842dcebc85e08dd3306a.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/564c0ebd5ce29c4ee4864004aee693deadd3128c.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/564c0ebd5ce29c4ee4864004aee693deadd3128c.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/9bfb42aa97dcd61e89f279ccaee988bccb4fabae.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/blobs/9bfb42aa97dcd61e89f279ccaee988bccb4fabae.incomplete'.
+Continuing without setting permissions.
+features ok: clipH 0.7
+Could not set the permissions on the file '/workspace/hf/hub/models--facebook--dinov2-large/blobs/5def28dd2a0ecb2561a4649703f13c4dc595ee95.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--facebook--dinov2-large/blobs/5def28dd2a0ecb2561a4649703f13c4dc595ee95.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--facebook--dinov2-large/blobs/399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--facebook--dinov2-large/blobs/399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/hf/hub/models--facebook--dinov2-large/blobs/ff5b47c2edcd1d3556d63c01a65d93b58b9efce1.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/hf/hub/models--facebook--dinov2-large/blobs/ff5b47c2edcd1d3556d63c01a65d93b58b9efce1.incomplete'.
+Continuing without setting permissions.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+features ok: dino 1.0
+features ok: dino 0.7
+clip_c1.0_emb    svr_C3         CV-MAE 7.110
+clip_c1.0_emb    svr_C10        CV-MAE 4.969
+clip_c1.0_emb    svr_C30        CV-MAE 4.595
+clip_c1.0_emb    ridge_a0.3     CV-MAE 6.761
+clip_c1.0_emb    ridge_a1       CV-MAE 6.523
+clip_c1.0_emb    ridge_a3       CV-MAE 6.110
+clip_c1.0_emb    ridge_a10      CV-MAE 5.598
+clip_c1.0_emb    krr_a0.05      CV-MAE 5.403
+clip_c1.0_emb    krr_a0.2       CV-MAE 5.615
+clip_c1.0_emb    cls_C0.01_ev   CV-MAE 5.049
+clip_c1.0_emb    cls_C0.01_med  CV-MAE 4.225
+clip_c1.0_emb    cls_C0.05_ev   CV-MAE 4.259
+clip_c1.0_emb    cls_C0.05_med  CV-MAE 4.329
+clip_c1.0_txt    svr_C3         CV-MAE 6.364
+clip_c1.0_txt    svr_C10        CV-MAE 5.569
+clip_c1.0_txt    svr_C30        CV-MAE 5.041
+clip_c1.0_txt    ridge_a0.3     CV-MAE 5.389
+clip_c1.0_txt    ridge_a1       CV-MAE 5.530
+clip_c1.0_txt    ridge_a3       CV-MAE 5.776
+clip_c1.0_txt    ridge_a10      CV-MAE 6.103
+clip_c1.0_txt    krr_a0.05      CV-MAE 4.821
+clip_c1.0_txt    krr_a0.2       CV-MAE 5.076
+clip_c1.0_txt    cls_C0.01_ev   CV-MAE 9.776
+clip_c1.0_txt    cls_C0.01_med  CV-MAE 7.200
+clip_c1.0_txt    cls_C0.05_ev   CV-MAE 6.459
+clip_c1.0_txt    cls_C0.05_med  CV-MAE 5.631
+clip_c0.7_emb    svr_C3         CV-MAE 6.679
+clip_c0.7_emb    svr_C10        CV-MAE 4.697
+clip_c0.7_emb    svr_C30        CV-MAE 4.347
+clip_c0.7_emb    ridge_a0.3     CV-MAE 6.950
+clip_c0.7_emb    ridge_a1       CV-MAE 6.622
+clip_c0.7_emb    ridge_a3       CV-MAE 6.053
+clip_c0.7_emb    ridge_a10      CV-MAE 5.266
+clip_c0.7_emb    krr_a0.05      CV-MAE 5.053
+clip_c0.7_emb    krr_a0.2       CV-MAE 5.281
+clip_c0.7_emb    cls_C0.01_ev   CV-MAE 4.911
+clip_c0.7_emb    cls_C0.01_med  CV-MAE 4.121
+clip_c0.7_emb    cls_C0.05_ev   CV-MAE 4.099
+clip_c0.7_emb    cls_C0.05_med  CV-MAE 4.068
+clip_c0.7_txt    svr_C3         CV-MAE 6.082
+clip_c0.7_txt    svr_C10        CV-MAE 5.224
+clip_c0.7_txt    svr_C30        CV-MAE 4.873
+clip_c0.7_txt    ridge_a0.3     CV-MAE 5.022
+clip_c0.7_txt    ridge_a1       CV-MAE 5.173
+clip_c0.7_txt    ridge_a3       CV-MAE 5.403
+clip_c0.7_txt    ridge_a10      CV-MAE 5.765
+clip_c0.7_txt    krr_a0.05      CV-MAE 4.535
+clip_c0.7_txt    krr_a0.2       CV-MAE 4.879
+clip_c0.7_txt    cls_C0.01_ev   CV-MAE 9.334
+clip_c0.7_txt    cls_C0.01_med  CV-MAE 6.569
+clip_c0.7_txt    cls_C0.05_ev   CV-MAE 6.162
+clip_c0.7_txt    cls_C0.05_med  CV-MAE 5.257
+siglip_c1.0_emb  svr_C3         CV-MAE 7.539
+siglip_c1.0_emb  svr_C10        CV-MAE 5.125
+siglip_c1.0_emb  svr_C30        CV-MAE 4.779
+siglip_c1.0_emb  ridge_a0.3     CV-MAE 6.240
+siglip_c1.0_emb  ridge_a1       CV-MAE 6.100
+siglip_c1.0_emb  ridge_a3       CV-MAE 5.804
+siglip_c1.0_emb  ridge_a10      CV-MAE 5.300
+siglip_c1.0_emb  krr_a0.05      CV-MAE 5.350
+siglip_c1.0_emb  krr_a0.2       CV-MAE 5.598
+siglip_c1.0_emb  cls_C0.01_ev   CV-MAE 4.861
+siglip_c1.0_emb  cls_C0.01_med  CV-MAE 4.259
+siglip_c1.0_emb  cls_C0.05_ev   CV-MAE 4.291
+siglip_c1.0_emb  cls_C0.05_med  CV-MAE 4.293
+siglip_c1.0_txt  svr_C3         CV-MAE 6.709
+siglip_c1.0_txt  svr_C10        CV-MAE 5.606
+siglip_c1.0_txt  svr_C30        CV-MAE 5.066
+siglip_c1.0_txt  ridge_a0.3     CV-MAE 5.507
+siglip_c1.0_txt  ridge_a1       CV-MAE 5.808
+siglip_c1.0_txt  ridge_a3       CV-MAE 6.118
+siglip_c1.0_txt  ridge_a10      CV-MAE 6.511
+siglip_c1.0_txt  krr_a0.05      CV-MAE 4.527
+siglip_c1.0_txt  krr_a0.2       CV-MAE 4.999
+siglip_c1.0_txt  cls_C0.01_ev   CV-MAE 9.108
+siglip_c1.0_txt  cls_C0.01_med  CV-MAE 6.817
+siglip_c1.0_txt  cls_C0.05_ev   CV-MAE 6.513
+siglip_c1.0_txt  cls_C0.05_med  CV-MAE 5.707
+siglip_c0.7_emb  svr_C3         CV-MAE 7.178
+siglip_c0.7_emb  svr_C10        CV-MAE 5.074
+siglip_c0.7_emb  svr_C30        CV-MAE 4.727
+siglip_c0.7_emb  ridge_a0.3     CV-MAE 6.745
+siglip_c0.7_emb  ridge_a1       CV-MAE 6.545
+siglip_c0.7_emb  ridge_a3       CV-MAE 6.189
+siglip_c0.7_emb  ridge_a10      CV-MAE 5.587
+siglip_c0.7_emb  krr_a0.05      CV-MAE 5.452
+siglip_c0.7_emb  krr_a0.2       CV-MAE 5.682
+siglip_c0.7_emb  cls_C0.01_ev   CV-MAE 4.713
+siglip_c0.7_emb  cls_C0.01_med  CV-MAE 4.204
+siglip_c0.7_emb  cls_C0.05_ev   CV-MAE 4.151
+siglip_c0.7_emb  cls_C0.05_med  CV-MAE 4.229
+siglip_c0.7_txt  svr_C3         CV-MAE 6.486
+siglip_c0.7_txt  svr_C10        CV-MAE 5.421
+siglip_c0.7_txt  svr_C30        CV-MAE 4.905
+siglip_c0.7_txt  ridge_a0.3     CV-MAE 5.454
+siglip_c0.7_txt  ridge_a1       CV-MAE 5.673
+siglip_c0.7_txt  ridge_a3       CV-MAE 5.946
+siglip_c0.7_txt  ridge_a10      CV-MAE 6.312
+siglip_c0.7_txt  krr_a0.05      CV-MAE 4.560
+siglip_c0.7_txt  krr_a0.2       CV-MAE 4.940
+siglip_c0.7_txt  cls_C0.01_ev   CV-MAE 9.042
+siglip_c0.7_txt  cls_C0.01_med  CV-MAE 6.840
+siglip_c0.7_txt  cls_C0.05_ev   CV-MAE 6.497
+siglip_c0.7_txt  cls_C0.05_med  CV-MAE 5.729
+siglip2_c0.7_emb svr_C3         CV-MAE 7.450
+siglip2_c0.7_emb svr_C10        CV-MAE 5.239
+siglip2_c0.7_emb svr_C30        CV-MAE 4.686
+siglip2_c0.7_emb ridge_a0.3     CV-MAE 6.940
+siglip2_c0.7_emb ridge_a1       CV-MAE 6.649
+siglip2_c0.7_emb ridge_a3       CV-MAE 6.114
+siglip2_c0.7_emb ridge_a10      CV-MAE 5.401
+siglip2_c0.7_emb krr_a0.05      CV-MAE 5.335
+siglip2_c0.7_emb krr_a0.2       CV-MAE 5.653
+siglip2_c0.7_emb cls_C0.01_ev   CV-MAE 4.842
+siglip2_c0.7_emb cls_C0.01_med  CV-MAE 4.401
+siglip2_c0.7_emb cls_C0.05_ev   CV-MAE 4.305
+siglip2_c0.7_emb cls_C0.05_med  CV-MAE 4.253
+siglip2_c0.7_txt svr_C3         CV-MAE 6.896
+siglip2_c0.7_txt svr_C10        CV-MAE 5.782
+siglip2_c0.7_txt svr_C30        CV-MAE 4.996
+siglip2_c0.7_txt ridge_a0.3     CV-MAE 5.232
+siglip2_c0.7_txt ridge_a1       CV-MAE 5.404
+siglip2_c0.7_txt ridge_a3       CV-MAE 5.606
+siglip2_c0.7_txt ridge_a10      CV-MAE 5.895
+siglip2_c0.7_txt krr_a0.05      CV-MAE 4.430
+siglip2_c0.7_txt krr_a0.2       CV-MAE 4.946
+siglip2_c0.7_txt cls_C0.01_ev   CV-MAE 9.303
+siglip2_c0.7_txt cls_C0.01_med  CV-MAE 7.152
+siglip2_c0.7_txt cls_C0.05_ev   CV-MAE 6.781
+siglip2_c0.7_txt cls_C0.05_med  CV-MAE 5.798
+clipH_c0.7_emb   svr_C3         CV-MAE 6.201
+clipH_c0.7_emb   svr_C10        CV-MAE 4.473
+clipH_c0.7_emb   svr_C30        CV-MAE 4.193
+clipH_c0.7_emb   ridge_a0.3     CV-MAE 6.058
+clipH_c0.7_emb   ridge_a1       CV-MAE 5.843
+clipH_c0.7_emb   ridge_a3       CV-MAE 5.437
+clipH_c0.7_emb   ridge_a10      CV-MAE 4.863
+clipH_c0.7_emb   krr_a0.05      CV-MAE 4.787
+clipH_c0.7_emb   krr_a0.2       CV-MAE 4.991
+clipH_c0.7_emb   cls_C0.01_ev   CV-MAE 4.541
+clipH_c0.7_emb   cls_C0.01_med  CV-MAE 4.081
+clipH_c0.7_emb   cls_C0.05_ev   CV-MAE 4.051
+clipH_c0.7_emb   cls_C0.05_med  CV-MAE 4.280
+clipH_c0.7_txt   svr_C3         CV-MAE 6.193
+clipH_c0.7_txt   svr_C10        CV-MAE 5.457
+clipH_c0.7_txt   svr_C30        CV-MAE 5.069
+clipH_c0.7_txt   ridge_a0.3     CV-MAE 5.494
+clipH_c0.7_txt   ridge_a1       CV-MAE 5.708
+clipH_c0.7_txt   ridge_a3       CV-MAE 5.958
+clipH_c0.7_txt   ridge_a10      CV-MAE 6.185
+clipH_c0.7_txt   krr_a0.05      CV-MAE 4.465
+clipH_c0.7_txt   krr_a0.2       CV-MAE 4.873
+clipH_c0.7_txt   cls_C0.01_ev   CV-MAE 9.155
+clipH_c0.7_txt   cls_C0.01_med  CV-MAE 6.476
+clipH_c0.7_txt   cls_C0.05_ev   CV-MAE 6.255
+clipH_c0.7_txt   cls_C0.05_med  CV-MAE 5.362
+dino_c1.0_emb    svr_C3         CV-MAE 6.729
+dino_c1.0_emb    svr_C10        CV-MAE 5.116
+dino_c1.0_emb    svr_C30        CV-MAE 4.810
+dino_c1.0_emb    ridge_a0.3     CV-MAE 5.387
+dino_c1.0_emb    ridge_a1       CV-MAE 5.362
+dino_c1.0_emb    ridge_a3       CV-MAE 5.296
+dino_c1.0_emb    ridge_a10      CV-MAE 5.125
+dino_c1.0_emb    krr_a0.05      CV-MAE 4.999
+dino_c1.0_emb    krr_a0.2       CV-MAE 5.100
+dino_c1.0_emb    cls_C0.01_ev   CV-MAE 4.769
+dino_c1.0_emb    cls_C0.01_med  CV-MAE 4.737
+dino_c1.0_emb    cls_C0.05_ev   CV-MAE 4.545
+dino_c1.0_emb    cls_C0.05_med  CV-MAE 4.859
+dino_c0.7_emb    svr_C3         CV-MAE 6.264
+dino_c0.7_emb    svr_C10        CV-MAE 4.876
+dino_c0.7_emb    svr_C30        CV-MAE 4.521
+dino_c0.7_emb    ridge_a0.3     CV-MAE 4.928
+dino_c0.7_emb    ridge_a1       CV-MAE 4.891
+dino_c0.7_emb    ridge_a3       CV-MAE 4.806
+dino_c0.7_emb    ridge_a10      CV-MAE 4.613
+dino_c0.7_emb    krr_a0.05      CV-MAE 4.654
+dino_c0.7_emb    krr_a0.2       CV-MAE 4.821
+dino_c0.7_emb    cls_C0.01_ev   CV-MAE 4.604
+dino_c0.7_emb    cls_C0.01_med  CV-MAE 4.507
+dino_c0.7_emb    cls_C0.05_ev   CV-MAE 4.402
+dino_c0.7_emb    cls_C0.05_med  CV-MAE 4.589
+concat_emb       svr_C3         CV-MAE 6.172
+concat_emb       svr_C10        CV-MAE 4.450
+concat_emb       svr_C30        CV-MAE 4.133
+concat_emb       ridge_a0.3     CV-MAE 4.074
+concat_emb       ridge_a1       CV-MAE 4.073
+concat_emb       ridge_a3       CV-MAE 4.069
+concat_emb       ridge_a10      CV-MAE 4.057
+concat_emb       krr_a0.05      CV-MAE 4.394
+concat_emb       krr_a0.2       CV-MAE 4.613
+concat_emb       cls_C0.01_ev   CV-MAE 3.891
+concat_emb       cls_C0.01_med  CV-MAE 3.992
+concat_emb       cls_C0.05_ev   CV-MAE 3.892
+concat_emb       cls_C0.05_med  CV-MAE 4.129
+weights: {'clip_c0.7_emb|cls_C0.05_med': 0.092, 'clip_c0.7_txt|krr_a0.05': 0.205, 'siglip_c1.0_txt|krr_a0.05': 0.024, 'siglip_c0.7_emb|cls_C0.05_ev': 0.043, 'siglip2_c0.7_emb|cls_C0.05_med': 0.167, 'siglip2_c0.7_txt|krr_a0.05': 0.117, 'clipH_c0.7_emb|cls_C0.05_ev': 0.106, 'clipH_c0.7_txt|krr_a0.05': 0.045, 'dino_c0.7_emb|cls_C0.05_ev': 0.021, 'concat_emb|cls_C0.01_ev': 0.181}
+ENSEMBLE CV-MAE 3.685 | best single 3.891
+raw 3.685 vs snapped-to-grid 3.613
+-> using snapped predictions
+wrote submission.csv: 96 rows, model predictions for 96, filled 0

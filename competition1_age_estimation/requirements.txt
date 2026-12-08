@@ -1,0 +1,11 @@
+torch
+transformers>=4.50,<5
+huggingface_hub<1.0
+scikit-learn
+scipy
+joblib
+pandas
+numpy
+pillow
+sentencepiece
+protobuf
