@@ -36,15 +36,9 @@ appear on both sides of a split; a random split would leak near-identical frames
 folds, so their out-of-fold (OOF) predictions are directly comparable.
 
 ## Approach at a glance
-```mermaid
-flowchart LR
-    A["7,140 drone images<br/>(6,471 train + 669 test)"] --> B["verify_data.py<br/>check every image"]
-    B --> C["det_features.py x 3<br/>YOLO11x 3x2 + 4x3 tiles, YOLO-World<br/>418 zero-shot count features"]
-    B --> D["count_cnn.py x 3<br/>ConvNeXt global + 2 density networks<br/>5 video folds each"]
-    C --> E["stack.py<br/>14 candidates on the same folds<br/>LightGBM, CatBoost, residual, blends"]
-    D --> E
-    E --> F["per-column blend<br/>submission_final.csv<br/>(refuses to write if any test image is missing)"]
-```
+![Approach diagram](report/approach_diagram.png)
+
+Grey: data and preparation; blue: models, all evaluated on the same folds; orange: the final submission. Each box is one script of this folder.
 
 ## How complex is this solution
 | | |
