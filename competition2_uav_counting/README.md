@@ -10,13 +10,14 @@ Metric: MAE over both columns (lower is better).
 | Public leaderboard | **5.14 - rank 3** (Dec 8, 2026; one submission) |
 | Cross-validation MAE (5 folds of whole videos, 6,471 images) | **5.506** (vehicles 5.444, people 5.568); median baseline 14.85 |
 | Details | [`results_final.md`](results_final.md), [`logs/`](logs/) |
+| **Report (PDF)** | [`report/Competition2_Report_Rutvikkumar_Dave.pdf`](report/Competition2_Report_Rutvikkumar_Dave.pdf) |
 
 ## Data
 | | |
 |---|---|
 | Training | 6,471 images with image-level counts only (`training.csv`); vehicles mean 25 (max 332), people mean 16 (max 888) |
-| Test | 669 images: 548 released with the training images + **121 released on Dec 8, 6 PM** (the private-leaderboard part: 121/669 = 18%) |
-| Sizes | 960x540 up to 2000x1500 |
+| Test | 669 images: 548 released with the training images + **121 released on Dec 8, 6 PM** (scrambled file names, no video id) |
+| Sizes | 480x360 up to 2000x1500 (11 different sizes) |
 
 `verify_data.py` checks every listed image before training; with the final test set it reports 669/669 test images.
 
@@ -30,9 +31,32 @@ lower than what is visible. The models therefore learn the dataset's counting co
 simply counting every detection.
 
 ## Validation
-5 folds of **whole video sequences** (the first field of the file name), balanced by image count. Frames of one video never
+5 folds of **whole video sequences** (the first field of the file name; 208 videos), balanced by image count (1,294-1,295 images and 41-42 videos per fold). Frames of one video never
 appear on both sides of a split; a random split would leak near-identical frames. All models and all combinations use the same
 folds, so their out-of-fold (OOF) predictions are directly comparable.
+
+## Approach at a glance
+```mermaid
+flowchart LR
+    A["7,140 drone images<br/>(6,471 train + 669 test)"] --> B["verify_data.py<br/>check every image"]
+    B --> C["det_features.py x 3<br/>YOLO11x 3x2 + 4x3 tiles, YOLO-World<br/>418 zero-shot count features"]
+    B --> D["count_cnn.py x 3<br/>ConvNeXt global + 2 density networks<br/>5 video folds each"]
+    C --> E["stack.py<br/>14 candidates on the same folds<br/>LightGBM, CatBoost, residual, blends"]
+    D --> E
+    E --> F["per-column blend<br/>submission_final.csv<br/>(refuses to write if any test image is missing)"]
+```
+
+## How complex is this solution
+| | |
+|---|---|
+| Detectors | YOLO11x (3x2 and 4x3 tiles) and YOLO-World (3x2): 27 detector passes per image, ~193,000 passes over 7,140 images |
+| Detector features | 418 per image (counts at 9 confidence levels, confidence sums, box sizes; full image and tiles) |
+| Networks | 3 configurations x 5 folds = **15 networks** (ConvNeXt-Tiny ~28 M parameters: global + density; ConvNeXt-Small ~50 M: density); one more high-resolution global network stopped after its first fold |
+| Training | **195 network epochs** (~1.0 million training images seen at 1024x576 or 1344x768) |
+| Second level | 14 candidates; 50 LightGBM + 10 CatBoost models (2 columns x 5 folds per variant); per-column pair/weight search inside the folds |
+| Validation | 5 leakage-free folds of whole videos; all models and combinations on the same folds |
+| Compute | 1x NVIDIA H100 SXM 80 GB; 189 min of network training according to the logs, plus the three detector passes |
+| Reproducibility | fixed seeds, all logs, detector features and network predictions saved; byte-identical rebuild of the final CSV |
 
 ## Pipeline
 | Step | Script | What it does |
@@ -76,20 +100,21 @@ people = 0.80 x LightGBM + 0.20 x CatBoost.
 
 | Version | Added | CV MAE |
 |---|---|---|
-| v1/v2 | YOLO11x 3x2 + 4x3 tiles, ConvNeXt-Tiny global, LightGBM | 5.85 |
-| v3 | YOLO-World | 5.70 |
-| v4 | density network, per-column blending | 5.535 |
-| final | ConvNeXt-Small density, residual and CatBoost candidates | **5.506** |
+| v1 | YOLO11x full image + 3x2 tiles, ConvNeXt-Tiny global, LightGBM | 5.873 |
+| v2 | + YOLO11x 4x3 tiles | 5.848 |
+| v3 | + YOLO-World | 5.696 |
+| v4 | + density network, per-column blending | 5.535 |
+| final | + ConvNeXt-Small density, residual and CatBoost candidates | **5.506** |
 
-**What did not help:** a higher-resolution *global* ConvNeXt (fold 1: 6.89 / 8.06 vs. density 6.54 / 8.10 - it was stopped in
+**What did not help:** a higher-resolution *global* ConvNeXt at 1344x768 (first fold: vehicles 6.89 / people 8.06 vs. density 6.54 / 8.10 - it was stopped in
 favour of the density head; `logs/cnn_hr.log`); video-context features (5.600 vs. 5.549); a log-target combiner (5.755);
-isotonic calibration (5.879). An error audit (`analysis/`) shows the remaining error is concentrated in crowded images: the
+isotonic calibration (5.879). An error audit of an intermediate (v4-stage) blend (`analysis/`) shows the remaining error is concentrated in crowded images: the
 worst 10% of images cause 38% of the error, and images with 75+ objects are systematically under-counted.
 
 ## Reproduce
 ```bash
 pip install -r requirements.txt            # exact versions used: requirements-lock.txt
-bash run.sh /path/to/data                  # full pipeline, ~4 h on one H100 80 GB
+bash run.sh /path/to/data                  # full pipeline on one H100 80 GB (networks: 189 min in the logs, plus 3 detector passes)
 ```
 Quick check without retraining: the detector results (`cache/det_*.npz`) and the networks' out-of-fold + test predictions
 (`preds/*.npz`) are included, so
@@ -117,6 +142,7 @@ Hardware: RunPod, 1x NVIDIA H100 SXM 80 GB.
 `convnext_small.fb_in22k` (timm, ImageNet-22k). All public, general-purpose weights; none trained on VisDrone.
 
 ## Use of AI
-As required by the competition rules: code, analysis and documentation were developed with the help of AI assistants
+The competition rules (Kaggle "Rules" tab) state: *"Any use of AI needs to be disclosed."*
+Disclosure: code, analysis and documentation were developed with the help of AI assistants
 (Claude by Anthropic; the error-audit script in `analysis/` was drafted with another AI assistant and reviewed before use).
 All experiments were run, and all results checked, by the student.
