@@ -33,17 +33,9 @@ frames of the same tile position are usually 10 min to a few hours apart (median
 a tile's rain amount correlates 0.89 with the same tile in the previous frame. This motivated the "neighbouring frames" inputs and features below.
 
 ## Approach at a glance
-```mermaid
-flowchart LR
-    A["50,993 satellite tiles<br/>(40,000 train + 10,993 test)"] --> B["verify_data.py<br/>check every image"]
-    B --> C["common.py<br/>GOES timestamps, week folds,<br/>neighbouring frames, image cache"]
-    C --> D["gbm.py<br/>114 hand-made features<br/>LightGBM L2 + Tweedie"]
-    C --> E["train_cnn.py<br/>5 pretrained CNNs x 5 folds<br/>5-output multi-task head"]
-    D --> F["preds/<br/>out-of-fold + test predictions<br/>of all 7 models"]
-    E --> F
-    F --> G["ensemble.py<br/>7 combination strategies<br/>scored on the same folds"]
-    G --> H["make_final.py<br/>average of the 2 best ConvNeXt-Tiny<br/>submission_v3avg.csv"]
-```
+![Approach diagram](report/approach_diagram.png)
+
+Grey: data and preparation; blue: models, all evaluated on the same folds; orange: the final submission. Each box is one script of this folder.
 
 ## Approach in detail
 ### Step 1 - Understand the target before modelling
