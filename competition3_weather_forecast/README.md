@@ -7,7 +7,7 @@ Metric: RMSE (lower is better).
 |---|---|
 | Student / Kaggle username | Rutvikkumar Dave / `rutvikkumardave` |
 | Final submission (selected on Kaggle) | [`submission/submission_v3avg.csv`](submission/submission_v3avg.csv) - 10,993 rows |
-| Public leaderboard | **0.18 - rank 1 of 13** (Dec 7, 2026; v2 and v3avg both 0.18) |
+| Public leaderboard | **0.18 - rank 1 of 12 teams** (Dec 7, 2026; v2 and v3avg both 0.18) |
 | Cross-validation RMSE (5 week-based folds, 40,000 tiles) | **0.4661** (constant-mean baseline: 1.0922) |
 | Approach / complexity | [Approach in detail](#approach-in-detail), [How complex is this solution](#how-complex-is-this-solution) |
 | Details | [`results_final.md`](results_final.md) |
@@ -21,16 +21,16 @@ storms (rain amounts up to 48); the summer test period is calmer (the all-0.01 s
 | | |
 |---|---|
 | Training | 40,000 tiles, 256x256 grayscale PNG, ~3,000 GOES scenes, Sept 1 2025 - June 19 2026 |
-| Test | 10,000 tiles from June 20 - Aug 31 2026 (same tile positions) + 993 tiles from 48 scenes with scrambled names at positions not seen in training (professor's test set, released Dec 7) |
+| Test | 10,000 tiles from June 20 - Aug 31 2026 (same tile positions) + 993 tiles from 48 scenes with scrambled names at 139 positions not seen in training (professor's test set, released Dec 7) |
 | Target | `rain_amount` = `rainfall_rate_mm_h` x `rain_coverage_pct` (checked: identical up to rounding) |
 | Distribution | 49% zeros; long tail (99th percentile 3.1, max 48) - RMSE is dominated by the few heavy-rain tiles |
 
 `verify_data.py` checks that every image named in `train.csv` / `test.csv` exists and opens, and
 must print `data verified - safe to train` before any training.
 
-Scene ids follow GOES naming (`YYYYDDDHHMMSSs`), so each tile has a timestamp. Frames of the same
-tile position are 20 min - 3 h apart, and a tile's rain amount correlates 0.89 with the same tile in
-the previous frame. This motivated the "neighbouring frames" inputs and features below.
+Scene ids follow GOES naming (`YYYYDDDHHMMSSs`), so each training and regular test tile has a timestamp. Consecutive
+frames of the same tile position are usually 10 min to a few hours apart (median 1.8 h); for frames at most 3 h apart,
+a tile's rain amount correlates 0.89 with the same tile in the previous frame. This motivated the "neighbouring frames" inputs and features below.
 
 ## Approach at a glance
 ```mermaid
@@ -54,8 +54,8 @@ For RMSE this means one thing: the score is decided by the few storm tiles, and 
 small values everywhere) cannot win. Every later decision (loss functions, outputs, how models are combined) follows from this.
 
 ### Step 2 - Validation that cannot leak
-Neighbouring frames of the same tile are 20 min - 3 h apart and nearly identical (rain amount correlation 0.89 with the
-previous frame). A random split would put almost the same image on both sides and report a score that is far too good.
+Neighbouring frames of the same tile are often only 10 min - 3 h apart and nearly identical (rain amount correlation 0.89
+with the previous frame when at most 3 h apart). A random split would put almost the same image on both sides and report a score that is far too good.
 Instead, `common.py` parses the GOES scene id (`YYYYDDDHHMMSSs`) into a timestamp, groups tiles into **whole calendar weeks**
 and deals the weeks round-robin to 5 folds (week mod 5), so each fold covers every season and no day is split.
 All 7 models use exactly these folds, so their out-of-fold (OOF) predictions can be compared and combined honestly.
@@ -106,8 +106,9 @@ Five networks were trained, each as 5 fold models (25 trained networks in total)
 **Findings.** More frames made the result worse (1 frame 0.475 < 3 frames 0.513 < 5 frames 0.606), even though the labels of
 neighbouring frames are strongly correlated - the extra channels most likely add noise and make
 overfitting easier.
-The bigger ConvNeXt-Small was not better than Tiny. 15 epochs were slightly better than 12; the training loss keeps falling
-after about 8 epochs while the validation error flattens, so training much longer would only overfit.
+The bigger ConvNeXt-Small was not better than Tiny. The 15-epoch run (also a different seed) was slightly better than the 12-epoch run; the validation error was
+still improving slowly at the end (fold 0: 0.42 after epoch 9, 0.40 after epoch 15), so a somewhat longer schedule might
+still help a little - more than 15 epochs was not tested.
 
 ### Step 5 - Combining the models (`ensemble.py`)
 The 7 models give 27 prediction columns (5 per CNN + 2 trees). Seven combination strategies were compared on the same week folds;
@@ -145,7 +146,7 @@ the file selected on Kaggle. The scrambled-name test scenes were checked separat
 | Hand-made features | 114 per tile (image, time context, scene context) |
 | Combination | 27 prediction columns, 7 strategies compared on identical folds |
 | Validation | 5 leakage-free folds of whole calendar weeks, all models on the same folds |
-| Compute | 1x NVIDIA H100 (94 GB), about 3.5 h for the whole pipeline; mixed precision, data and augmentation on the GPU |
+| Compute | 1x NVIDIA H100 (94 GB), 164 min of CNN training according to the logs, plus data loading and prediction; mixed precision, data and augmentation on the GPU |
 | Reproducibility | fixed seeds, saved OOF/test predictions of every model, resumable folds, byte-identical rebuild of the final CSV |
 
 ## Submission history
@@ -164,9 +165,9 @@ solution developed:
 (7 models); `results_final.md` is `results_v3.md` plus the note on the final selection.
 
 ## Test-set check (scrambled scenes)
-The 993 professor-released tiles get much higher predictions than the normal test tiles (mean 1.57
+The 993 professor-released tiles get much higher predictions than the normal test tiles (mean 1.58
 vs. 0.06). Checked before submitting: their brightness distribution matches the normal test images
-(mean 187 vs. 191, no blank or saturated areas), and all five models - including the boosted trees,
+(mean 187 vs. 191, no blank or saturated areas), and all seven models - including the boosted trees,
 which work on completely different inputs - agree that these scenes are rainy. Predictions were kept.
 
 ## Pretrained models and data use
@@ -209,7 +210,7 @@ byte-identical to the file selected on Kaggle.
 | `run.log`, `extra.log` | training logs: every epoch and fold of all models |
 | `requirements.txt`, `requirements-lock.txt` | packages; exact versions used on the H100 pod |
 Hardware: RunPod, 1x NVIDIA H100 NVL (94 GB). About 25 s per epoch for ConvNeXt-Tiny; the whole
-pipeline (7 models) takes about 3.5 h. Seeds are fixed (42; the second ConvNeXt-Tiny uses 7). The script creates
+pipeline (7 models) takes roughly 3 h (164 min of logged CNN training plus loading and prediction). Seeds are fixed (42; the second ConvNeXt-Tiny uses 7). The script creates
 `cache/` (decoded images, features), `preds/` (per-model OOF and test predictions),
 `submission/submission_v3avg.csv` (final) and `results_final.md`. GPU non-determinism can change the last
 decimals.
