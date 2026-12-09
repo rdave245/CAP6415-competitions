@@ -1,0 +1,84 @@
+nohup: ignoring input
+images: cache cache/img_all_1024x576.npy
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+[cnx_t] fold 0 ep 1/15 loss 1.0897 val MAE veh 24.96/18.03 ppl 18.51/17.39 (log/raw head)  79s
+[cnx_t] fold 0 ep 2/15 loss 0.6101 val MAE veh 20.00/14.31 ppl 16.94/15.93 (log/raw head)  119s
+[cnx_t] fold 0 ep 3/15 loss 0.5132 val MAE veh 14.65/11.04 ppl 14.29/13.81 (log/raw head)  158s
+[cnx_t] fold 0 ep 4/15 loss 0.4463 val MAE veh 11.08/9.05 ppl 11.75/11.73 (log/raw head)  196s
+[cnx_t] fold 0 ep 5/15 loss 0.4034 val MAE veh 9.20/8.15 ppl 10.18/10.42 (log/raw head)  235s
+[cnx_t] fold 0 ep 6/15 loss 0.3579 val MAE veh 8.07/7.63 ppl 9.23/9.51 (log/raw head)  274s
+[cnx_t] fold 0 ep 7/15 loss 0.3228 val MAE veh 7.58/7.42 ppl 8.76/9.05 (log/raw head)  312s
+[cnx_t] fold 0 ep 8/15 loss 0.2848 val MAE veh 7.38/7.30 ppl 8.53/8.79 (log/raw head)  351s
+[cnx_t] fold 0 ep 9/15 loss 0.2501 val MAE veh 7.29/7.27 ppl 8.45/8.68 (log/raw head)  390s
+[cnx_t] fold 0 ep 10/15 loss 0.2224 val MAE veh 7.27/7.21 ppl 8.43/8.61 (log/raw head)  428s
+[cnx_t] fold 0 ep 11/15 loss 0.1917 val MAE veh 7.24/7.18 ppl 8.43/8.61 (log/raw head)  467s
+[cnx_t] fold 0 ep 12/15 loss 0.1707 val MAE veh 7.26/7.20 ppl 8.45/8.63 (log/raw head)  506s
+[cnx_t] fold 0 ep 13/15 loss 0.1526 val MAE veh 7.25/7.22 ppl 8.47/8.65 (log/raw head)  545s
+[cnx_t] fold 0 ep 14/15 loss 0.1399 val MAE veh 7.27/7.23 ppl 8.49/8.66 (log/raw head)  584s
+[cnx_t] fold 0 ep 15/15 loss 0.1346 val MAE veh 7.27/7.24 ppl 8.52/8.67 (log/raw head)  623s
+[cnx_t] fold 1 ep 1/15 loss 1.1298 val MAE veh 23.27/20.15 ppl 16.32/14.57 (log/raw head)  47s
+[cnx_t] fold 1 ep 2/15 loss 0.6577 val MAE veh 18.59/15.28 ppl 14.25/12.14 (log/raw head)  86s
+[cnx_t] fold 1 ep 3/15 loss 0.5442 val MAE veh 13.32/10.27 ppl 11.16/9.66 (log/raw head)  124s
+[cnx_t] fold 1 ep 4/15 loss 0.4833 val MAE veh 9.47/7.24 ppl 8.82/8.04 (log/raw head)  163s
+[cnx_t] fold 1 ep 5/15 loss 0.4223 val MAE veh 7.05/5.93 ppl 7.47/7.07 (log/raw head)  202s
+[cnx_t] fold 1 ep 6/15 loss 0.3753 val MAE veh 6.13/5.57 ppl 6.85/6.53 (log/raw head)  240s
+[cnx_t] fold 1 ep 7/15 loss 0.3309 val MAE veh 5.73/5.45 ppl 6.66/6.25 (log/raw head)  279s
+[cnx_t] fold 1 ep 8/15 loss 0.2953 val MAE veh 5.55/5.42 ppl 6.50/6.07 (log/raw head)  317s
+[cnx_t] fold 1 ep 9/15 loss 0.2634 val MAE veh 5.47/5.42 ppl 6.38/5.94 (log/raw head)  356s
+[cnx_t] fold 1 ep 10/15 loss 0.2280 val MAE veh 5.45/5.44 ppl 6.32/5.86 (log/raw head)  394s
+[cnx_t] fold 1 ep 11/15 loss 0.2004 val MAE veh 5.43/5.45 ppl 6.30/5.83 (log/raw head)  434s
+[cnx_t] fold 1 ep 12/15 loss 0.1781 val MAE veh 5.43/5.45 ppl 6.34/5.81 (log/raw head)  474s
+[cnx_t] fold 1 ep 13/15 loss 0.1556 val MAE veh 5.43/5.46 ppl 6.34/5.79 (log/raw head)  513s
+[cnx_t] fold 1 ep 14/15 loss 0.1447 val MAE veh 5.42/5.47 ppl 6.33/5.77 (log/raw head)  552s
+[cnx_t] fold 1 ep 15/15 loss 0.1386 val MAE veh 5.42/5.47 ppl 6.35/5.76 (log/raw head)  591s
+[cnx_t] fold 2 ep 1/15 loss 1.1532 val MAE veh 20.41/18.21 ppl 14.51/13.13 (log/raw head)  39s
+[cnx_t] fold 2 ep 2/15 loss 0.6397 val MAE veh 15.85/13.26 ppl 12.70/11.37 (log/raw head)  77s
+[cnx_t] fold 2 ep 3/15 loss 0.5297 val MAE veh 11.23/9.55 ppl 10.16/8.98 (log/raw head)  116s
+[cnx_t] fold 2 ep 4/15 loss 0.4648 val MAE veh 8.01/7.21 ppl 8.26/7.55 (log/raw head)  154s
+[cnx_t] fold 2 ep 5/15 loss 0.4093 val MAE veh 6.45/6.19 ppl 7.10/6.79 (log/raw head)  193s
+[cnx_t] fold 2 ep 6/15 loss 0.3634 val MAE veh 5.90/5.80 ppl 6.59/6.47 (log/raw head)  232s
+[cnx_t] fold 2 ep 7/15 loss 0.3289 val MAE veh 5.80/5.71 ppl 6.36/6.36 (log/raw head)  270s
+[cnx_t] fold 2 ep 8/15 loss 0.2873 val MAE veh 5.80/5.67 ppl 6.26/6.31 (log/raw head)  308s
+[cnx_t] fold 2 ep 9/15 loss 0.2537 val MAE veh 5.87/5.68 ppl 6.22/6.25 (log/raw head)  347s
+[cnx_t] fold 2 ep 10/15 loss 0.2220 val MAE veh 5.81/5.65 ppl 6.20/6.23 (log/raw head)  385s
+[cnx_t] fold 2 ep 11/15 loss 0.1959 val MAE veh 5.83/5.65 ppl 6.20/6.21 (log/raw head)  423s
+[cnx_t] fold 2 ep 12/15 loss 0.1724 val MAE veh 5.88/5.68 ppl 6.18/6.20 (log/raw head)  462s
+[cnx_t] fold 2 ep 13/15 loss 0.1506 val MAE veh 5.88/5.69 ppl 6.19/6.19 (log/raw head)  500s
+[cnx_t] fold 2 ep 14/15 loss 0.1400 val MAE veh 5.87/5.70 ppl 6.19/6.19 (log/raw head)  538s
+[cnx_t] fold 2 ep 15/15 loss 0.1334 val MAE veh 5.89/5.70 ppl 6.18/6.18 (log/raw head)  577s
+[cnx_t] fold 3 ep 1/15 loss 1.0979 val MAE veh 23.43/20.53 ppl 13.56/12.22 (log/raw head)  39s
+[cnx_t] fold 3 ep 2/15 loss 0.6344 val MAE veh 19.59/14.80 ppl 11.88/10.35 (log/raw head)  77s
+[cnx_t] fold 3 ep 3/15 loss 0.5425 val MAE veh 13.92/10.56 ppl 9.05/8.06 (log/raw head)  116s
+[cnx_t] fold 3 ep 4/15 loss 0.4836 val MAE veh 10.00/8.27 ppl 6.79/6.41 (log/raw head)  154s
+[cnx_t] fold 3 ep 5/15 loss 0.4268 val MAE veh 7.86/7.07 ppl 5.61/5.54 (log/raw head)  193s
+[cnx_t] fold 3 ep 6/15 loss 0.3827 val MAE veh 6.79/6.49 ppl 5.26/5.21 (log/raw head)  231s
+[cnx_t] fold 3 ep 7/15 loss 0.3334 val MAE veh 6.19/6.14 ppl 5.28/5.09 (log/raw head)  269s
+[cnx_t] fold 3 ep 8/15 loss 0.2963 val MAE veh 5.85/5.94 ppl 5.43/5.12 (log/raw head)  305s
+[cnx_t] fold 3 ep 9/15 loss 0.2657 val MAE veh 5.77/5.82 ppl 5.47/5.16 (log/raw head)  344s
+[cnx_t] fold 3 ep 10/15 loss 0.2315 val MAE veh 5.71/5.73 ppl 5.49/5.23 (log/raw head)  386s
+[cnx_t] fold 3 ep 11/15 loss 0.2074 val MAE veh 5.67/5.67 ppl 5.52/5.26 (log/raw head)  425s
+[cnx_t] fold 3 ep 12/15 loss 0.1810 val MAE veh 5.64/5.62 ppl 5.51/5.31 (log/raw head)  464s
+[cnx_t] fold 3 ep 13/15 loss 0.1602 val MAE veh 5.61/5.61 ppl 5.54/5.34 (log/raw head)  503s
+[cnx_t] fold 3 ep 14/15 loss 0.1472 val MAE veh 5.61/5.59 ppl 5.53/5.36 (log/raw head)  543s
+[cnx_t] fold 3 ep 15/15 loss 0.1415 val MAE veh 5.62/5.58 ppl 5.53/5.38 (log/raw head)  582s
+[cnx_t] fold 4 ep 1/15 loss 1.1491 val MAE veh 22.62/16.96 ppl 13.75/11.16 (log/raw head)  39s
+[cnx_t] fold 4 ep 2/15 loss 0.6247 val MAE veh 19.09/13.77 ppl 12.42/10.38 (log/raw head)  79s
+[cnx_t] fold 4 ep 3/15 loss 0.5312 val MAE veh 14.99/10.44 ppl 10.34/8.82 (log/raw head)  118s
+[cnx_t] fold 4 ep 4/15 loss 0.4683 val MAE veh 11.21/8.45 ppl 8.34/7.35 (log/raw head)  158s
+[cnx_t] fold 4 ep 5/15 loss 0.4128 val MAE veh 8.98/7.59 ppl 7.02/6.41 (log/raw head)  197s
+[cnx_t] fold 4 ep 6/15 loss 0.3675 val MAE veh 7.96/7.25 ppl 6.34/6.00 (log/raw head)  236s
+[cnx_t] fold 4 ep 7/15 loss 0.3344 val MAE veh 7.40/7.05 ppl 6.05/5.85 (log/raw head)  276s
+[cnx_t] fold 4 ep 8/15 loss 0.2951 val MAE veh 7.18/6.94 ppl 5.96/5.83 (log/raw head)  315s
+[cnx_t] fold 4 ep 9/15 loss 0.2555 val MAE veh 7.09/6.91 ppl 5.91/5.80 (log/raw head)  354s
+[cnx_t] fold 4 ep 10/15 loss 0.2258 val MAE veh 7.07/6.90 ppl 5.89/5.80 (log/raw head)  393s
+[cnx_t] fold 4 ep 11/15 loss 0.2003 val MAE veh 7.05/6.90 ppl 5.86/5.80 (log/raw head)  433s
+[cnx_t] fold 4 ep 12/15 loss 0.1757 val MAE veh 7.04/6.89 ppl 5.86/5.82 (log/raw head)  470s
+[cnx_t] fold 4 ep 13/15 loss 0.1592 val MAE veh 7.02/6.89 ppl 5.87/5.85 (log/raw head)  509s
+[cnx_t] fold 4 ep 14/15 loss 0.1450 val MAE veh 7.01/6.89 ppl 5.88/5.87 (log/raw head)  549s
+[cnx_t] fold 4 ep 15/15 loss 0.1407 val MAE veh 7.03/6.89 ppl 5.88/5.87 (log/raw head)  587s
+[cnx_t] OOF MAE veh_log: 6.245
+[cnx_t] OOF MAE ppl_log: 6.492
+[cnx_t] OOF MAE veh_raw: 6.175
+[cnx_t] OOF MAE ppl_raw: 6.374
+[cnx_t] model=convnext_tiny.fb_in22k size=1024x576 epochs=15 oof_mae_log=6.368 oof_mae_avg=6.196  | test images predicted: 548 of 669
+saved preds/cnx_t.npz

@@ -1,0 +1,9 @@
+training.csv (6471, 3) columns ['Image', 'vehicles', 'people']
+test.csv (669, 3) | sample-solution.csv (669, 3) columns ['Image', 'vehicles', 'people']  <- submission header
+image files found: 7140
+train images present 6471/6471 | test present 669/669
+image sizes (sample): {(1400, 1050): 70, (1400, 788): 43, (1360, 765): 38, (2000, 1500): 30, (960, 540): 26, (1920, 1080): 24}
+vehicles: mean 25.3 median 19 max 332 | MAE of median 16.46
+people: mean 16.4 median 9 max 888 | MAE of median 13.24
+
+data verified - safe to train

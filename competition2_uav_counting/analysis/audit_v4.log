@@ -1,0 +1,59 @@
+nohup: ignoring input
+lgb_det fold 0 [7.75907336 8.43011583]
+lgb_det fold 1 [5.94204019 5.20401855]
+lgb_det fold 2 [5.48995363 6.11437403]
+lgb_det fold 3 [6.01313756 5.20015456]
+lgb_det fold 4 [7.34698609 5.04559505]
+lgb_all_heads fold 0 [6.61776062 8.08725869]
+lgb_all_heads fold 1 [5.17156105 4.81916538]
+lgb_all_heads fold 2 [5.35316847 5.72642968]
+lgb_all_heads fold 3 [4.98377125 5.19629057]
+lgb_all_heads fold 4 [6.56723338 4.69010819]
+cat_all_heads fold 0 [6.72046332 8.24633205]
+cat_all_heads fold 1 [5.12055641 4.80061824]
+cat_all_heads fold 2 [5.30061824 5.58500773]
+cat_all_heads fold 3 [5.07959815 5.10587326]
+cat_all_heads fold 4 [6.55641422 4.55795981]
+cat_residual fold 0 [6.61698842 8.33204633]
+cat_residual fold 1 [5.17310665 5.16692427]
+cat_residual fold 2 [5.37017002 5.61360124]
+cat_residual fold 3 [4.92503864 5.55641422]
+cat_residual fold 4 [6.42040185 4.97681607]
+blend 0 vehicles cnx_dens_raw cat_all_heads 0.6000000000000001
+blend 0 people cat_all_heads cnx_dens_raw 0.7000000000000001
+blend 1 vehicles cnx_dens_raw lgb_all_heads 0.5
+blend 1 people cat_all_heads cnx_dens_raw 0.55
+blend 2 vehicles cat_residual cnx_dens_raw 0.45
+blend 2 people cnx_dens_raw lgb_det 0.5
+blend 3 vehicles cnx_dens_raw cat_all_heads 0.65
+blend 3 people cat_all_heads cnx_dens_raw 0.7000000000000001
+blend 4 vehicles cnx_dens_raw cat_all_heads 0.65
+blend 4 people cat_all_heads cnx_dens_raw 0.55
+
+Exploratory OOF (not fully nested):
+crossfit_blend               5.5960  5.6005  5.5916
+cat_all_heads                5.7076  5.7557  5.6596
+lgb_all_heads                5.7215  5.7388  5.7042
+cnx_dens_raw                 5.7667  5.6511  5.8824
+cnx_dens_mean                5.7685  5.6501  5.8869
+cnx_dens_log                 5.7711  5.6538  5.8883
+cat_residual                 5.8154  5.7013  5.9295
+cnx_t_mean                   6.1834  6.0525  6.3142
+lgb_det                      6.2548  6.5104  5.9992
+cnx_t_raw                    6.2646  6.1683  6.3608
+cnx_t_log                    6.3632  6.2431  6.4834
+Per-image perfect-selector oracle (NOT achievable score): [2.96662031 3.22840365] 3.097511976510586
+Best exploratory candidate: crossfit_blend top 10% share of total error: 0.38005357340108253
+Actual-count error audit: vehicles
+0 10 n 1737 MAE 1.7956246401842257 bias 0.9929573842954184 error share 0.08606274661295218
+10 30 n 2747 MAE 4.010556971241354 bias 0.67940385049661 error share 0.3039927154327971
+30 75 n 1711 MAE 8.816481589713618 bias -3.201204487301927 error share 0.4162412736955382
+75 150 n 254 MAE 22.484251968503937 bias -17.466206801680098 error share 0.15758395187770757
+150 inf n 22 MAE 59.5 bias -59.56201334370851 error share 0.03611931238100494
+Actual-count error audit: people
+0 10 n 3346 MAE 2.4922295277943816 bias 1.2404643168195115 error share 0.23046734654395712
+10 30 n 2096 MAE 5.414599236641221 bias -1.8267362065426078 error share 0.3136555841140867
+30 75 n 840 MAE 11.698809523809524 bias -6.885725678178627 error share 0.2715916314291242
+75 150 n 170 MAE 26.41176470588235 bias -19.976050029954603 error share 0.12409142414946245
+150 inf n 19 MAE 114.63157894736842 bias -114.76292377001937 error share 0.06019401376336954
+Saved training-only audit to audit_v4 ; no final CSV generated.

@@ -1,0 +1,12 @@
+images: read 7140 of 7140 into cache/img_all_1344x768.npy
+[cnx_dens] fold 0: loaded models/cnx_dens_fold0.pt
+[cnx_dens] fold 1: loaded models/cnx_dens_fold1.pt
+[cnx_dens] fold 2: loaded models/cnx_dens_fold2.pt
+[cnx_dens] fold 3: loaded models/cnx_dens_fold3.pt
+[cnx_dens] fold 4: loaded models/cnx_dens_fold4.pt
+[cnx_dens] OOF MAE veh_log: 5.663
+[cnx_dens] OOF MAE ppl_log: 5.896
+[cnx_dens] OOF MAE veh_raw: 5.662
+[cnx_dens] OOF MAE ppl_raw: 5.893
+[cnx_dens] model=convnext_tiny.fb_in22k head=density size=1344x768 epochs=15 oof_mae_log=5.780 oof_mae_avg=5.779  | test images predicted: 669 of 669
+saved preds/cnx_dens.npz

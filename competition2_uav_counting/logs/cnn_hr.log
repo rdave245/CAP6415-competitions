@@ -1,0 +1,16 @@
+images: cache cache/img_all_1344x768.npy
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+[cnx_hr] fold 0 ep 1/12 loss 1.0976 val MAE veh 24.86/18.26 ppl 18.28/17.38 (log/raw head)  112s
+[cnx_hr] fold 0 ep 2/12 loss 0.6100 val MAE veh 20.56/15.16 ppl 17.26/16.55 (log/raw head)  176s
+[cnx_hr] fold 0 ep 3/12 loss 0.5169 val MAE veh 14.96/11.35 ppl 14.98/14.16 (log/raw head)  239s
+[cnx_hr] fold 0 ep 4/12 loss 0.4661 val MAE veh 10.70/9.23 ppl 12.17/12.04 (log/raw head)  301s
+[cnx_hr] fold 0 ep 5/12 loss 0.4049 val MAE veh 8.65/8.25 ppl 10.10/10.43 (log/raw head)  363s
+[cnx_hr] fold 0 ep 6/12 loss 0.3568 val MAE veh 7.67/7.74 ppl 9.12/9.54 (log/raw head)  426s
+[cnx_hr] fold 0 ep 7/12 loss 0.3142 val MAE veh 7.21/7.50 ppl 8.59/9.03 (log/raw head)  488s
+[cnx_hr] fold 0 ep 8/12 loss 0.2717 val MAE veh 7.01/7.35 ppl 8.35/8.79 (log/raw head)  550s
+[cnx_hr] fold 0 ep 9/12 loss 0.2375 val MAE veh 6.92/7.24 ppl 8.20/8.64 (log/raw head)  613s
+[cnx_hr] fold 0 ep 10/12 loss 0.2080 val MAE veh 6.86/7.16 ppl 8.10/8.56 (log/raw head)  675s
+[cnx_hr] fold 0 ep 11/12 loss 0.1874 val MAE veh 6.87/7.12 ppl 8.08/8.54 (log/raw head)  738s
+[cnx_hr] fold 0 ep 12/12 loss 0.1784 val MAE veh 6.89/7.11 ppl 8.06/8.52 (log/raw head)  801s
+[cnx_hr] fold 1 ep 1/12 loss 1.0990 val MAE veh 24.56/17.04 ppl 16.49/16.85 (log/raw head)  73s
+[cnx_hr] fold 1 ep 2/12 loss 0.6276 val MAE veh 18.78/12.30 ppl 14.34/12.75 (log/raw head)  135s
